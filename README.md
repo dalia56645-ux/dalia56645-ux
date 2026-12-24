@@ -1,4 +1,4 @@
-# Hi, I'm Dalia! 🌸
+# Hi, I'm Dalia! 
 
 Student at the Faculty of Computers and Information Technology, Innovation University.
 
